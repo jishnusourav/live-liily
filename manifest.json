@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Living Lilies — Animated ASCII New Tab",
+  "version": "1.0.0",
+  "description": "A lightweight animated ASCII & 3D WebGL floral New Tab extension for Brave — living lilies, wind physics, gyroscopic orbit, ASCII clock, search bar, and shortcuts.",
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "Living Lilies — Animated ASCII New Tab"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "topSites"
+  ]
+}

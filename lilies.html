@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New Tab — Living Lilies ASCII</title>
+<meta name="description" content="A generative 3D WebGL & Animated ASCII floral New Tab experience crafted with parametric curves, wind physics, and 3-axis gyroscopic kinematics by Jishnu Sourav.">
+<meta name="author" content="Jishnu Sourav">
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="ascii" aria-hidden="true"></canvas>
+
+<header class="top-bar">
+  <!-- Left: ASCII Clock & Personalized Greeting -->
+  <div class="clock-panel">
+    <div class="clock-pill glass">
+      <span class="ascii-time" id="asciiTime">12:00</span>
+      <span class="ascii-ampm" id="asciiAmpm">PM</span>
+    </div>
+    <div class="greeting-row glass">
+      <div class="brand-dot" id="themeDot"></div>
+      <span id="greetingText">Good evening,</span>
+      <span class="user-name" id="userName" title="Click to edit name">Jishnu</span>
+    </div>
+  </div>
+
+  <!-- Center: Minimal Liquid-Glass Search & Shortcuts -->
+  <div class="center-hub">
+    <form class="searchbar glass" id="searchForm" action="https://search.brave.com/search" method="get" autocomplete="off" role="search">
+      <button type="button" class="engine-btn" id="engineBtn" title="Switch search engine">🦁</button>
+      <input type="text" name="q" id="searchInput" placeholder="Search with Brave" aria-label="Search the web">
+    </form>
+    <nav class="shortcuts" id="shortcuts" aria-label="Top shortcuts"></nav>
+  </div>
+
+  <!-- Right: Renderer Mode, Color Mood, Snapshot -->
+  <div class="action-group">
+    <button type="button" class="action-btn glass" id="modeBtn" title="Toggle ASCII / 3D Mode (Key: A)">
+      <span id="modeLabel">⌨️ ASCII Live</span>
+    </button>
+    <button type="button" class="action-btn glass" id="moodBtn" title="Switch Color Mood (Key: C)">
+      <span id="moodLabel">🌸 Ruby Crimson</span>
+    </button>
+    <button type="button" class="action-btn glass" id="shotBtn" title="Take Snapshot (Key: S)">
+      📸 Snapshot
+    </button>
+  </div>
+</header>
+
+<!-- Bottom Controls HUD -->
+<footer class="hud glass" id="hud">
+  <span><kbd>Drag / Tilt</kbd> Gyro</span>
+  <span>•</span>
+  <span><kbd>A</kbd> ASCII / 3D</span>
+  <span>•</span>
+  <span><kbd>C</kbd> Mood</span>
+  <span>•</span>
+  <span><kbd>R</kbd> Bloom</span>
+  <span>•</span>
+  <span><kbd>Space</kbd> Pause</span>
+  <span>•</span>
+  <span><kbd>S</kbd> Capture</span>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="lilies-engine.js"></script>
+<script src="newtab-ui.js"></script>
+</body>
+</html>
